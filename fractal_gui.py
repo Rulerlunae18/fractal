@@ -1,3 +1,16 @@
+/**
+ * ____        _           _                       
+ * |  _ \ _   _| | ___ _ __| |_   _ _ __   __ _  ___ 
+ * | |_) | | | | |/ _ \ '__| | | | | '_ \ / _` |/ _ \
+ * |  _ <| |_| | |  __/ |  | | |_| | | | | (_| |  __/
+ * |_| \_\\__,_|_|\___|_|  |_|\__,_|_| |_|\__,_|\___|
+ * * Project: fractal
+ * Author: Rulerlunae
+ * Repository: https://github.com/Rulerlunae18/fractal
+ * Description: A fractal rendering program with zoom capability up to 1.5x
+ * * "Any sufficiently advanced bug is indistinguishable from a feature."
+ */
+
 from PyQt5 import QtCore, QtGui, QtWidgets
 import sys
 import numpy as np
